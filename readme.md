@@ -1,23 +1,13 @@
-<p align="center">
-  <img src="./assets/aurora-veil.svg" alt="{{Jayant Goyal}} — {{Software Engineer}}" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/{{JayantGoyal27}}/{{JayantGoyal27}}/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/{{JayantGoyal27}}/{{JayantGoyal27}}/output/snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/{{JayantGoyal27}}/{{JayantGoyal27}}/output/snake.svg" width="100%" />
+</picture>
 
-<table align="center" width="80%" border="0">
-  <tr>
-    <td valign="top" align="left">
+### {{Jayant Goyal}}
 
-### currently
-{{currently_paragraph}}
+> *{{Software Engineer}}*
 
-### writing
-{{writing_paragraph}}
+The snake above is built fresh every day — it's eating real commits, not props.
 
-    </td>
-    <td valign="top" align="right" width="36%">
-      <em>"{{epigraph}}"</em><br>
-      <sub>— {{epigraph_attribution}}</sub><br><br>
-      <a href="{{website_url}}">{{website}}</a><br>
-      <a href="https://twitter.com/{{twitter}}">@{{twitter}}</a>
-    </td>
-  </tr>
-</table>
+— [{{website}}]({{website_url}}) · [@{{twitter}}](https://twitter.com/{{twitter}})
